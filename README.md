@@ -1,1 +1,1 @@
-# myblogs
+# Blogs
